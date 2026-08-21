@@ -1,0 +1,773 @@
+[
+  {
+    "id": "DEMO-A",
+    "display_id": "DEMO-A",
+    "task": "普通话图片描述（合成示例）",
+    "task_description": "受试者描述厨房场景；用于演示健康对照范围的界面呈现。",
+    "audio": "",
+    "duration": 32.0,
+    "role_counts": {
+      "participant": 4,
+      "examiner": 1
+    },
+    "role_note": "合成演示中已区分检查者与受试者；仅分析受试者发言。",
+    "truth": "健康对照（合成）",
+    "source_group": "公开合成病例，不来自真实患者",
+    "scores": {
+      "b1": 0.22,
+      "b2": 0.31,
+      "ours": 0.24
+    },
+    "diagnoses": {
+      "b1": "本次语音样本未见明确的认知语言异常信号",
+      "b2": "本次语音样本未见明确的认知语言异常信号",
+      "ours": "本次语音样本未见明确的认知语言异常信号"
+    },
+    "metrics": {
+      "words": 82,
+      "speech_rate_wpm": 88.1,
+      "type_token_ratio": 0.56,
+      "core_coverage": 0.68,
+      "disfluency_100w": 3.4,
+      "silence_fraction": 0.16,
+      "qc_reliability": 0.91
+    },
+    "states": [
+      {
+        "key": "lexical",
+        "label": "词汇提取负担",
+        "description": "观察找词停顿、替代词和自我修正是否集中出现。",
+        "value": 0.24,
+        "value_label": "0.24",
+        "severity": "对照范围",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": -0.363636363636364,
+        "metric_details": [
+          {
+            "label": "找词相关停顿/分钟",
+            "value": 1.7,
+            "interpretation": "越高表示找词中断更频繁"
+          },
+          {
+            "label": "修正事件/100词",
+            "value": 2.9,
+            "interpretation": "越高表示表达修正更多"
+          }
+        ]
+      },
+      {
+        "key": "information",
+        "label": "信息密度",
+        "description": "观察单位时间内有效、具体且与任务相关的信息。",
+        "value": 0.31,
+        "value_label": "0.31",
+        "severity": "对照范围",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 0.2727272727272725,
+        "metric_details": [
+          {
+            "label": "有效内容比例",
+            "value": 0.83,
+            "interpretation": "越低表示有效信息占比减少"
+          },
+          {
+            "label": "关键内容覆盖率",
+            "value": 0.85,
+            "interpretation": "越低表示遗漏更多任务要点"
+          }
+        ]
+      },
+      {
+        "key": "pause",
+        "label": "停顿与连续性",
+        "description": "观察患者发言内部的停顿和语流中断，不把采访者等待时间计入。",
+        "value": 0.27,
+        "value_label": "0.27",
+        "severity": "对照范围",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": -0.090909090909091,
+        "metric_details": [
+          {
+            "label": "患者发言内静音比例",
+            "value": 0.17,
+            "interpretation": "越高表示患者语流中停顿更重"
+          },
+          {
+            "label": "长停顿/分钟",
+            "value": 1.5,
+            "interpretation": "越高表示长时间中断更多"
+          }
+        ]
+      },
+      {
+        "key": "output",
+        "label": "输出效率",
+        "description": "综合语速、有效发声时间和单位时间有效内容。",
+        "value": 0.22,
+        "value_label": "0.22",
+        "severity": "对照范围",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": -0.5454545454545456,
+        "metric_details": [
+          {
+            "label": "有效词/分钟",
+            "value": 82.8,
+            "interpretation": "越低表示单位时间有效输出减少"
+          },
+          {
+            "label": "有效发声占比",
+            "value": 0.71,
+            "interpretation": "越低表示持续输出能力下降"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "idx": 1,
+        "start": 0.0,
+        "end": 6.5,
+        "text": "我先看到厨房里有两个人。",
+        "words": 12,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 4.3,
+        "gap_before": 0.43,
+        "scores": {
+          "lexical": 0.24,
+          "information": 0.2112,
+          "pause": 0.2208,
+          "output": 0.19679999999999997
+        }
+      },
+      {
+        "idx": 2,
+        "start": 8.0,
+        "end": 14.5,
+        "text": "孩子站在凳子上拿饼干。",
+        "words": 11,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 5.6,
+        "gap_before": 0.56,
+        "scores": {
+          "lexical": 0.31,
+          "information": 0.2728,
+          "pause": 0.2852,
+          "output": 0.2542
+        }
+      },
+      {
+        "idx": 3,
+        "start": 16.0,
+        "end": 22.5,
+        "text": "水槽里的水溢出来了。",
+        "words": 10,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 4.9,
+        "gap_before": 0.49,
+        "scores": {
+          "lexical": 0.27,
+          "information": 0.2376,
+          "pause": 0.24840000000000004,
+          "output": 0.2214
+        }
+      },
+      {
+        "idx": 4,
+        "start": 24.0,
+        "end": 30.5,
+        "text": "整体场景我已经描述完了。",
+        "words": 12,
+        "core_units": [],
+        "disfluency_100w": 4.0,
+        "gap_before": 0.4,
+        "scores": {
+          "lexical": 0.22,
+          "information": 0.1936,
+          "pause": 0.2024,
+          "output": 0.18039999999999998
+        }
+      }
+    ],
+    "trajectory_reference": {
+      "lexical": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "information": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "pause": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "output": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      }
+    },
+    "trajectory_reference_label": "同任务健康对照",
+    "agent_report": {
+      "impression": "本次语音样本未见明确的认知语言异常信号",
+      "body": "直接智能体基于整段合成转录形成总体判断，重点关注停顿、找词和内容组织。",
+      "recommendation": "结合病史、功能变化和标准认知量表进一步评估。"
+    },
+    "ours_report": {
+      "impression": "本次语音样本未见明确的认知语言异常信号",
+      "summary": "系统把结论组织为可核查的临床状态，并连接到构成指标和具体片段。",
+      "counter": "受试者仍保留部分任务理解及有效信息表达，需要同时考虑反向证据。",
+      "recommendation": "如临床仍有疑虑，建议结合 MoCA 或 MMSE、日常功能史及正式神经心理评估；本页仅演示界面。"
+    }
+  },
+  {
+    "id": "DEMO-B",
+    "display_id": "DEMO-B",
+    "task": "普通话结构化访谈（合成示例）",
+    "task_description": "受试者回答日常记忆与语言组织问题；用于演示边界异常。",
+    "audio": "",
+    "duration": 32.0,
+    "role_counts": {
+      "participant": 4,
+      "examiner": 1
+    },
+    "role_note": "合成演示中已区分检查者与受试者；仅分析受试者发言。",
+    "truth": "轻度认知障碍（合成）",
+    "source_group": "公开合成病例，不来自真实患者",
+    "scores": {
+      "b1": 0.58,
+      "b2": 0.66,
+      "ours": 0.72
+    },
+    "diagnoses": {
+      "b1": "本次语音表现提示轻度认知障碍风险升高",
+      "b2": "本次语音表现提示轻度认知障碍风险升高",
+      "ours": "本次语音表现提示轻度认知障碍风险升高"
+    },
+    "metrics": {
+      "words": 82,
+      "speech_rate_wpm": 79.1,
+      "type_token_ratio": 0.5,
+      "core_coverage": 0.55,
+      "disfluency_100w": 7.8,
+      "silence_fraction": 0.3,
+      "qc_reliability": 0.91
+    },
+    "states": [
+      {
+        "key": "lexical",
+        "label": "词汇提取负担",
+        "description": "观察找词停顿、替代词和自我修正是否集中出现。",
+        "value": 0.56,
+        "value_label": "0.56",
+        "severity": "边界异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 2.545454545454546,
+        "metric_details": [
+          {
+            "label": "找词相关停顿/分钟",
+            "value": 3.9,
+            "interpretation": "越高表示找词中断更频繁"
+          },
+          {
+            "label": "修正事件/100词",
+            "value": 6.7,
+            "interpretation": "越高表示表达修正更多"
+          }
+        ]
+      },
+      {
+        "key": "information",
+        "label": "信息密度",
+        "description": "观察单位时间内有效、具体且与任务相关的信息。",
+        "value": 0.61,
+        "value_label": "0.61",
+        "severity": "边界异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 2.9999999999999996,
+        "metric_details": [
+          {
+            "label": "有效内容比例",
+            "value": 0.66,
+            "interpretation": "越低表示有效信息占比减少"
+          },
+          {
+            "label": "关键内容覆盖率",
+            "value": 0.71,
+            "interpretation": "越低表示遗漏更多任务要点"
+          }
+        ]
+      },
+      {
+        "key": "pause",
+        "label": "停顿与连续性",
+        "description": "观察患者发言内部的停顿和语流中断，不把采访者等待时间计入。",
+        "value": 0.52,
+        "value_label": "0.52",
+        "severity": "边界异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 2.1818181818181817,
+        "metric_details": [
+          {
+            "label": "患者发言内静音比例",
+            "value": 0.32,
+            "interpretation": "越高表示患者语流中停顿更重"
+          },
+          {
+            "label": "长停顿/分钟",
+            "value": 2.9,
+            "interpretation": "越高表示长时间中断更多"
+          }
+        ]
+      },
+      {
+        "key": "output",
+        "label": "输出效率",
+        "description": "综合语速、有效发声时间和单位时间有效内容。",
+        "value": 0.47,
+        "value_label": "0.47",
+        "severity": "边界异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 1.7272727272727268,
+        "metric_details": [
+          {
+            "label": "有效词/分钟",
+            "value": 72.3,
+            "interpretation": "越低表示单位时间有效输出减少"
+          },
+          {
+            "label": "有效发声占比",
+            "value": 0.63,
+            "interpretation": "越低表示持续输出能力下降"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "idx": 1,
+        "start": 0.0,
+        "end": 6.5,
+        "text": "这个图里……是在厨房。",
+        "words": 11,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 10.1,
+        "gap_before": 1.01,
+        "scores": {
+          "lexical": 0.56,
+          "information": 0.49280000000000007,
+          "pause": 0.5152000000000001,
+          "output": 0.4592
+        }
+      },
+      {
+        "idx": 2,
+        "start": 8.0,
+        "end": 14.5,
+        "text": "孩子好像要拿那个，饼干。",
+        "words": 12,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 11.0,
+        "gap_before": 1.1,
+        "scores": {
+          "lexical": 0.61,
+          "information": 0.5367999999999999,
+          "pause": 0.5612,
+          "output": 0.5002
+        }
+      },
+      {
+        "idx": 3,
+        "start": 16.0,
+        "end": 22.5,
+        "text": "母亲在洗东西，水已经出来了。",
+        "words": 14,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 9.4,
+        "gap_before": 0.94,
+        "scores": {
+          "lexical": 0.52,
+          "information": 0.4576,
+          "pause": 0.47840000000000005,
+          "output": 0.4264
+        }
+      },
+      {
+        "idx": 4,
+        "start": 24.0,
+        "end": 30.5,
+        "text": "我想一想，大概就是这些。",
+        "words": 12,
+        "core_units": [],
+        "disfluency_100w": 8.5,
+        "gap_before": 0.85,
+        "scores": {
+          "lexical": 0.47,
+          "information": 0.41359999999999997,
+          "pause": 0.4324,
+          "output": 0.38539999999999996
+        }
+      }
+    ],
+    "trajectory_reference": {
+      "lexical": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "information": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "pause": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "output": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      }
+    },
+    "trajectory_reference_label": "同任务健康对照",
+    "agent_report": {
+      "impression": "本次语音表现提示轻度认知障碍风险升高",
+      "body": "直接智能体基于整段合成转录形成总体判断，重点关注停顿、找词和内容组织。",
+      "recommendation": "结合病史、功能变化和标准认知量表进一步评估。"
+    },
+    "ours_report": {
+      "impression": "本次语音表现提示轻度认知障碍风险升高",
+      "summary": "系统把结论组织为可核查的临床状态，并连接到构成指标和具体片段。",
+      "counter": "受试者仍保留部分任务理解及有效信息表达，需要同时考虑反向证据。",
+      "recommendation": "如临床仍有疑虑，建议结合 MoCA 或 MMSE、日常功能史及正式神经心理评估；本页仅演示界面。"
+    }
+  },
+  {
+    "id": "DEMO-C",
+    "display_id": "DEMO-C",
+    "task": "普通话自发叙述（合成示例）",
+    "task_description": "受试者讲述近期经历；用于演示较高风险及证据回溯。",
+    "audio": "",
+    "duration": 32.0,
+    "role_counts": {
+      "participant": 4,
+      "examiner": 1
+    },
+    "role_note": "合成演示中已区分检查者与受试者；仅分析受试者发言。",
+    "truth": "阿尔茨海默病相关认知障碍（合成）",
+    "source_group": "公开合成病例，不来自真实患者",
+    "scores": {
+      "b1": 0.76,
+      "b2": 0.82,
+      "ours": 0.89
+    },
+    "diagnoses": {
+      "b1": "本次语音表现提示阿尔茨海默病相关认知障碍风险较高",
+      "b2": "本次语音表现提示阿尔茨海默病相关认知障碍风险较高",
+      "ours": "本次语音表现提示阿尔茨海默病相关认知障碍风险较高"
+    },
+    "metrics": {
+      "words": 82,
+      "speech_rate_wpm": 73.0,
+      "type_token_ratio": 0.45,
+      "core_coverage": 0.49,
+      "disfluency_100w": 10.9,
+      "silence_fraction": 0.4,
+      "qc_reliability": 0.91
+    },
+    "states": [
+      {
+        "key": "lexical",
+        "label": "词汇提取负担",
+        "description": "观察找词停顿、替代词和自我修正是否集中出现。",
+        "value": 0.78,
+        "value_label": "0.78",
+        "severity": "明显异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 4.545454545454546,
+        "metric_details": [
+          {
+            "label": "找词相关停顿/分钟",
+            "value": 5.5,
+            "interpretation": "越高表示找词中断更频繁"
+          },
+          {
+            "label": "修正事件/100词",
+            "value": 9.4,
+            "interpretation": "越高表示表达修正更多"
+          }
+        ]
+      },
+      {
+        "key": "information",
+        "label": "信息密度",
+        "description": "观察单位时间内有效、具体且与任务相关的信息。",
+        "value": 0.73,
+        "value_label": "0.73",
+        "severity": "明显异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 4.090909090909091,
+        "metric_details": [
+          {
+            "label": "有效内容比例",
+            "value": 0.6,
+            "interpretation": "越低表示有效信息占比减少"
+          },
+          {
+            "label": "关键内容覆盖率",
+            "value": 0.65,
+            "interpretation": "越低表示遗漏更多任务要点"
+          }
+        ]
+      },
+      {
+        "key": "pause",
+        "label": "停顿与连续性",
+        "description": "观察患者发言内部的停顿和语流中断，不把采访者等待时间计入。",
+        "value": 0.69,
+        "value_label": "0.69",
+        "severity": "明显异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 3.7272727272727266,
+        "metric_details": [
+          {
+            "label": "患者发言内静音比例",
+            "value": 0.43,
+            "interpretation": "越高表示患者语流中停顿更重"
+          },
+          {
+            "label": "长停顿/分钟",
+            "value": 3.8,
+            "interpretation": "越高表示长时间中断更多"
+          }
+        ]
+      },
+      {
+        "key": "output",
+        "label": "输出效率",
+        "description": "综合语速、有效发声时间和单位时间有效内容。",
+        "value": 0.64,
+        "value_label": "0.64",
+        "severity": "明显异常",
+        "reference": {
+          "q1": 0.18,
+          "median": 0.28,
+          "q3": 0.39,
+          "n": 120
+        },
+        "distance": 3.2727272727272725,
+        "metric_details": [
+          {
+            "label": "有效词/分钟",
+            "value": 65.1,
+            "interpretation": "越低表示单位时间有效输出减少"
+          },
+          {
+            "label": "有效发声占比",
+            "value": 0.58,
+            "interpretation": "越低表示持续输出能力下降"
+          }
+        ]
+      }
+    ],
+    "segments": [
+      {
+        "idx": 1,
+        "start": 0.0,
+        "end": 6.5,
+        "text": "这里有一个……一个人。",
+        "words": 11,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 14.0,
+        "gap_before": 1.4,
+        "scores": {
+          "lexical": 0.78,
+          "information": 0.6864,
+          "pause": 0.7176,
+          "output": 0.6396
+        }
+      },
+      {
+        "idx": 2,
+        "start": 8.0,
+        "end": 14.5,
+        "text": "他在拿东西，那个东西叫什么来着。",
+        "words": 16,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 13.1,
+        "gap_before": 1.31,
+        "scores": {
+          "lexical": 0.73,
+          "information": 0.6424,
+          "pause": 0.6716,
+          "output": 0.5985999999999999
+        }
+      },
+      {
+        "idx": 3,
+        "start": 16.0,
+        "end": 22.5,
+        "text": "旁边的人在做事情，水……水在流。",
+        "words": 16,
+        "core_units": [
+          "人物",
+          "动作"
+        ],
+        "disfluency_100w": 12.4,
+        "gap_before": 1.24,
+        "scores": {
+          "lexical": 0.69,
+          "information": 0.6072,
+          "pause": 0.6348,
+          "output": 0.5658
+        }
+      },
+      {
+        "idx": 4,
+        "start": 24.0,
+        "end": 30.5,
+        "text": "前面说过没有，我记不太清了。",
+        "words": 14,
+        "core_units": [],
+        "disfluency_100w": 11.5,
+        "gap_before": 1.15,
+        "scores": {
+          "lexical": 0.64,
+          "information": 0.5632,
+          "pause": 0.5888,
+          "output": 0.5247999999999999
+        }
+      }
+    ],
+    "trajectory_reference": {
+      "lexical": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "information": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "pause": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      },
+      "output": {
+        "q1": 0.16,
+        "median": 0.27,
+        "q3": 0.38,
+        "n": 480
+      }
+    },
+    "trajectory_reference_label": "同任务健康对照",
+    "agent_report": {
+      "impression": "本次语音表现提示阿尔茨海默病相关认知障碍风险较高",
+      "body": "直接智能体基于整段合成转录形成总体判断，重点关注停顿、找词和内容组织。",
+      "recommendation": "结合病史、功能变化和标准认知量表进一步评估。"
+    },
+    "ours_report": {
+      "impression": "本次语音表现提示阿尔茨海默病相关认知障碍风险较高",
+      "summary": "系统把结论组织为可核查的临床状态，并连接到构成指标和具体片段。",
+      "counter": "受试者仍保留部分任务理解及有效信息表达，需要同时考虑反向证据。",
+      "recommendation": "如临床仍有疑虑，建议结合 MoCA 或 MMSE、日常功能史及正式神经心理评估；本页仅演示界面。"
+    }
+  }
+]
