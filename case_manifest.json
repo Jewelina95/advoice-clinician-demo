@@ -4,7 +4,7 @@
     "display_id": "DEMO-01",
     "task": "标准图片描述（合成示例）",
     "task_description": "受试者描述厨房场景；演示标准图片描述通道及健康对照范围。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-01.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -261,7 +261,7 @@
     "display_id": "DEMO-02",
     "task": "普通话多图自发叙述（合成示例）",
     "task_description": "受试者根据连续场景图片组织一段完整叙述；演示轻度找词和信息组织变化。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-02.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -518,7 +518,7 @@
     "display_id": "DEMO-03",
     "task": "结构化认知访谈（合成示例）",
     "task_description": "检查者按照固定问题询问近期记忆、日常活动和语言表现；演示角色切分后的患者证据。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-03.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -775,7 +775,7 @@
     "display_id": "DEMO-04",
     "task": "公开视频自由讲话（合成示例）",
     "task_description": "受试者在非标准录制环境中自由讲话；演示外部场景下的质量限制和证据边界。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-04.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -1032,7 +1032,7 @@
     "display_id": "DEMO-05",
     "task": "普通话语义流畅性任务（合成示例）",
     "task_description": "受试者在限定时间内尽可能列举同一语义类别词语；演示输出效率和词汇提取。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-05.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -1289,7 +1289,7 @@
     "display_id": "DEMO-06",
     "task": "普通话长语音多任务 A（合成示例）",
     "task_description": "包含自我介绍、图片描述和事件回忆；演示健康对照范围内的长语音表现。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-06.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -1546,7 +1546,7 @@
     "display_id": "DEMO-07",
     "task": "普通话长语音多任务 B（合成示例）",
     "task_description": "包含自我介绍、图片描述和事件回忆；演示轻度认知障碍风险的长语音表现。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-07.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
@@ -1803,7 +1803,7 @@
     "display_id": "DEMO-08",
     "task": "普通话长语音多任务 C（合成示例）",
     "task_description": "包含自我介绍、图片描述和事件回忆；演示较高认知障碍风险及片段回溯。",
-    "audio": "",
+    "audio": "assets/audio/DEMO-08.mp3",
     "duration": 32.0,
     "role_counts": {
       "participant": 4,
